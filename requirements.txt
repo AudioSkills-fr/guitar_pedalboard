@@ -1,0 +1,12 @@
+# Bibliothèques du pedalboard (Python 3.9 ou plus récent).
+# Installation : python -m pip install -r requirements.txt
+# Tkinter est fourni avec Python (sous Linux : paquet python3-tk).
+
+# Calcul du signal audio
+numpy>=1.26
+
+# Entrée / sortie de la carte son (sous Linux : sudo apt install libportaudio2)
+sounddevice>=0.4.6
+
+# Lecture des fichiers MP3 / FLAC / OGG / AIFF (sans lui : WAV uniquement)
+soundfile>=0.12

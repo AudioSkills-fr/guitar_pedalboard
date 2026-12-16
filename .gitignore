@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/
+.venv/
+venv/
+
+# Créés par l'application, sur ton ordinateur
+recordings/
+board_presets/
